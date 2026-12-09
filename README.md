@@ -5,7 +5,7 @@ Most of what lives here started as a fix for something that bugged me at home.
 
 ## 🏠 What I'm working on
 
-- **My Ride K-12 for Home Assistant** *(in progress)*: a native integration, installable through HACS and set up entirely in the HA UI that puts school bus arrival times on a HA dashboard.
+- ![My Ride K-12 for Home Assistant](https://github.com/seconddune/myridek12) *(in progress)*: a native integration, installable through HACS and set up entirely in the HA UI that puts school bus arrival times on a HA dashboard.
 - **Custom Lovelace cards**: including a Cape Cod shark sightings card with an interactive Leaflet map, color-coded markers, and a list and map that stay in sync.
 - **Dashboards**: a three-view 3D printer dashboard (status, filament, diagnostics) for a Bambu Lab A1, a pool and weather station dashboard, and an away-mode security dashboard for when we travel.
 
