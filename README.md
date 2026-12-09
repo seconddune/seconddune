@@ -1,7 +1,6 @@
 # Hi, I'm Matt 👋
 
-I tinker with smart homes, 3D printers, and whatever else I can automate.
-Most of what lives here started as a fix for something that bugged me at home.
+I tinker with smart homes, 3D printers, app development and whatever else I can (or need to) learn for work or hobby.  I gravitate towards blending automation and code with physical things and crafts.
 
 ## 🏠 What I'm working on
 
