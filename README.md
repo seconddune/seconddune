@@ -21,6 +21,7 @@ I tinker with smart homes, 3D printers, app development and whatever else I can 
 ## 🔧 Off the keyboard
 
 - Printing parts and gadgets on a Bambu Lab A1
+- Physical world crafting like woodworking, diorama building, and robotics.
 
 ## 📫 Get in touch
 
